@@ -1,0 +1,19 @@
+[DEFAULT]
+
+# 给前端使用的外部访问 url
+base_url = http://127.0.0.1:5001
+
+[DB]
+host=
+port=
+user=
+password=
+database=
+
+# db: 1-celery broker, 2-celery_once, 3-redis_lock
+[REDIS]
+host =
+port =
+password =
+
+# sqlacodegen postgresql+psycopg2://docx:docx@192.168.50.102:5432/docx_new > docx_api/models.py

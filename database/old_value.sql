@@ -1,0 +1,1 @@
+ALTER TABLE public.file_version_variables ADD old_value varchar NOT NULL DEFAULT ''::character varying;
